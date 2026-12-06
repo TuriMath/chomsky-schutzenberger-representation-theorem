@@ -1,0 +1,14 @@
+{
+  "slug": "ChomskySchutzenberger",
+  "issue": "TuriMath/chomsky-schutzenberger-representation-theorem#1",
+  "tier": 3,
+  "source": "Chomsky–Schützenberger 1963; Autebert–Berstel–Boasson 1997 (Wikipedia: Chomsky–Schützenberger representation theorem)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["ContextFreeGrammar", "Language.IsRegular", "DFA", "NFA.toDFA_correct", "NFA.evalFrom_cons", "NFA.evalFrom_eq_biUnion_singleton", "DFA.evalFrom_of_append", "List.tails"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "First proof in Lean (no prior formalization found, see issue). Both directions proved from scratch. Reverse: triple construction on a DFA, soundness via a semantic predicate SemL, completeness by induction on the inductive Dyck predicate. Forward: PDA-style encoding of leftmost derivations as stack words (close A, open rhs reversed); Dyck = stack discipline, block language regular via an NFA on block suffixes. No Chomsky normal form, no closure lemmas needed. Nonterminals restricted to a finite set in the A<->B step (Equiv.lean)."
+}

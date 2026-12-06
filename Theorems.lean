@@ -2,3 +2,4 @@
 import Theorems.ChomskySchutzenberger.A
 import Theorems.ChomskySchutzenberger.B
 import Theorems.ChomskySchutzenberger.Equiv
+import Theorems.ChomskySchutzenberger.Proof
